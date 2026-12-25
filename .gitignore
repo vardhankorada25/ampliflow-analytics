@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+vc-tools/
+.env*
+*.log
+1366.png
+390.png
+ampliflow-analytics-demo/
